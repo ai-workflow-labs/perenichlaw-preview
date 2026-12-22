@@ -23,6 +23,7 @@
 .gen figure{position:absolute;will-change:transform;transition:none}
 .gen img{width:100%;height:100%;object-fit:cover;border-radius:4px;box-shadow:0 26px 54px rgb(5 38 90/.24)}
 .gen figcaption{position:absolute;left:0;top:calc(100% + .55rem);font-size:.9375rem;line-height:1.35;color:var(--muted);white-space:nowrap}.gen figcaption b{display:block;font-family:var(--serif);font-size:1.0625rem;color:var(--navy)}
+.g2 img,.g3 img{border:5px solid #fff}
 .g1{left:0;top:0;width:40%;height:60%;transform:translate3d(calc(var(--px,0)*-8px),calc(var(--sy,0)*-16px),-60px) rotateY(calc(13deg + var(--px,0)*3deg))}
 .g2{left:25%;top:37%;width:50%;height:53%;z-index:2;transform:translate3d(calc(var(--px,0)*6px),calc(var(--sy,0)*-44px),20px) rotateY(calc(3deg + var(--px,0)*3deg))}
 .g3{left:69%;top:3%;width:30%;height:63%;z-index:3;transform:translate3d(calc(var(--px,0)*20px),calc(var(--sy,0)*-80px),70px) rotateY(calc(-11deg + var(--px,0)*3deg))}
@@ -35,7 +36,7 @@
 /* story */
 .tale .story__step h3{font-size:clamp(1.375rem,1.2rem + .7vw,1.75rem);margin:.25rem 0 .75rem}.tale .story__step p{max-width:30rem;color:var(--muted)}.tale .yr{font-family:var(--serif);font-size:clamp(3rem,2rem + 3.6vw,5rem);line-height:1;color:var(--sky-deep);font-variant-numeric:tabular-nums}
 .tale .story__step .yr{color:var(--sky-deep)}
-.tale .story__step{padding:1.5rem 0}.tale .story__stage{background:var(--ice)}@media(min-width:62rem){.tale .story.is-live .story__stage{height:min(31rem,calc(100svh - 10rem))}}.tale .story__stage img{object-position:50% 18%}.tale .story__step img{object-position:50% 18%}
+.tale .story__step{padding:1.5rem 0}@media(min-width:62rem){.tale .story.is-live .story__step{min-height:52svh}}.tale .story__stage{background:var(--ice)}@media(min-width:62rem){.tale .story.is-live .story__stage{height:min(31rem,calc(100svh - 10rem))}}.tale .story__stage img{object-position:50% 18%}.tale .story__step img{object-position:50% 18%}
 /* index of cases */
 .idx{display:grid;grid-template-columns:19rem 1fr;gap:2rem 4rem}.idx .stick{position:sticky;top:7.5rem;align-self:start}.idx .stick p{margin:1rem 0}
 .idx ul{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}

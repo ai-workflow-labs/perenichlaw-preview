@@ -31,6 +31,7 @@
 .act{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;align-items:center}
 .act .btn{--btn:var(--dawn);--btn-t:#2b1503}.act .btn:hover{--btn:#ffcb99}
 .act .tel{color:#fff}
+.faces{display:flex;align-items:center;gap:1rem;margin-top:1.9rem;color:#dfe9f8;font-size:var(--small);line-height:1.45}.faces div{display:flex}.faces img{width:4rem;height:4rem;border-radius:50%;object-fit:cover;object-position:50% 11%;border:3px solid #dfe9f8}.faces img+img{margin-left:-.8rem}
 .still{position:absolute;right:var(--gut);bottom:1.25rem;z-index:3;display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:.4rem 1rem;border-radius:999px;border:1px solid rgb(255 255 255/.4);background:rgb(3 26 64/.72);color:#fff;font-size:.9375rem;font-weight:700}
 .proof{border-top:1px solid rgb(255 255 255/.26);padding:1.35rem 0 3rem}
 .proof ul{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:2rem}
@@ -38,7 +39,7 @@
 .stars{display:inline-flex;color:var(--dawn);vertical-align:-3px}.stars .ico{width:1.05rem;height:1.05rem}
 .path{padding:26svh 0 0}
 .path__head{max-width:33rem;margin-bottom:24svh}.path__head h2{color:#fff}.path__head p{color:#dfe9f8;margin-top:.75rem}
-.step{min-height:66svh}
+.step{min-height:58svh}
 .step>div{width:min(100%,29rem);background:#fff;color:var(--ink);border-radius:20px;padding:1.75rem 2rem 2rem;box-shadow:0 30px 70px rgb(3 20 52/.35)}
 .step b{display:inline-block;color:var(--blue);font-size:var(--small);margin-bottom:.4rem}
 .step p{margin-top:.6rem;color:var(--muted)}
@@ -108,8 +109,8 @@ footer.ft{background:var(--navy-deep);color:#d3e0f4;overflow:hidden}
   .hd{padding-inline:.6rem;padding-top:.6rem}.hd__in{padding-left:1rem}
   .stage::after{background:linear-gradient(0deg,rgb(3 20 52/.94) 12%,rgb(3 20 52/.62) 52%,transparent 74%)}
   .hero{align-items:flex-end;min-height:calc(100svh - 5rem);padding:5rem 0 1.5rem}.hero .lead{margin:.85rem 0 1.35rem}
-  .act .btn{width:100%}.proof ul{grid-template-columns:1fr;gap:1rem}.still{bottom:auto;top:5.25rem;right:.75rem;width:2.75rem;padding:0;justify-content:center}.still span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  .path{padding-top:14svh}.path__head{margin-bottom:16svh}.step{min-height:0;margin-bottom:34svh}.step:last-child{min-height:0;margin-bottom:20svh}.step>div{padding:1.4rem 1.4rem 1.6rem}
+  .act .btn{width:100%}.faces{margin-top:.9rem}.faces img{width:3rem;height:3rem}.proof ul{grid-template-columns:1fr;gap:1rem}.still{bottom:auto;top:5.25rem;right:.75rem;width:2.75rem;padding:0;justify-content:center}.still span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .path{padding-top:14svh}.path__head{margin-bottom:16svh}.step{min-height:0;margin-bottom:26svh}.step:last-child{min-height:0;margin-bottom:20svh}.step>div{padding:1.4rem 1.4rem 1.6rem}
   .six{grid-template-columns:1fr 1fr;gap:1.5rem .9rem}.span{display:block}.span svg{display:none}.span ul,.span ul:first-of-type{text-align:left}.fan .head{text-align:left;justify-items:start}.span li{border-bottom:1px solid #cfdaec}.span li a{padding:.3rem 0;width:100%}
   .bars{grid-template-columns:1fr}.quote{grid-template-columns:1fr}.score{display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:center}.score strong{font-size:3rem}.score p{flex-basis:100%}
   .card{padding:1.4rem}.off{grid-template-columns:1fr}.ft__in{grid-template-columns:1fr;gap:1.75rem}.ft{padding-bottom:0}.ft .legal a{margin:0 1rem 0 0}
@@ -129,7 +130,8 @@ footer.ft{background:var(--navy-deep);color:#d3e0f4;overflow:hidden}
     <section class="hero" data-hero><div class="wrap">
       <h1>Clearwater injury lawyers for the road back.</h1>
       <p class="lead">Hurt in an accident anywhere in Tampa Bay? The Perenich family takes on the insurance company while you heal.</p>
-      <div class="act"><a class="btn" href="#contact">Get a free case evaluation<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="tel" href="tel:+17276692828"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>(727) 669-2828, day or night</span></a></div>
+      <div class="act"><a class="btn" href="#contact">Get a free case evaluation<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="tel" href="tel:+17276692828"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>(727) 669-2828</span></a></div>
+      <div class="faces"><div><img src="assets/img/face-greg.webp" width="192" height="192" alt="Greg Perenich"><img src="assets/img/face-tim.webp" width="192" height="192" alt="Tim Perenich"><img src="assets/img/face-terence.webp" width="192" height="192" alt="Terence Perenich"><img src="assets/img/face-michael.webp" width="192" height="192" alt="Michael Perenich"></div><p>Greg, Tim, Terence and Michael.<br>Three brothers and a son.</p></div>
     </div></section>
     <div class="proof"><div class="wrap"><ul>
       <li><strong>4.9 on Google <span class="stars" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span></strong><span>from 186 reviews, November 2026</span></li>
